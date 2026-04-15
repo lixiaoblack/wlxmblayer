@@ -1,0 +1,67 @@
+#m-section-wrap {
+  position: fixed;
+  z-index: 999;
+  width: 440px;
+  height: 300px;
+  right: 20px;
+  bottom: 20px;
+  background: #fff;
+  padding: 10px;
+  text-align: center;
+  display: flex;
+  flex-flow: column;
+}
+#m-section-wrap .m-section-title {
+  font-weight: 600;
+}
+#m-section-wrap .m-section-sub-title {
+  font-size: 14px;
+  margin-top: 10px;
+}
+#m-section-wrap .m-section-canvas-wrap {
+  display: flex;
+  flex: 1;
+}
+#m-section-wrap .m-section-canvas-wrap > div {
+  height: 100%;
+  margin: 0 8px;
+}
+#m-section-wrap .m-section-canvas-wrap .m-section-canvas-hight {
+  flex: 0 1 40px;
+  background: #0f0;
+}
+#m-section-wrap .m-section-canvas-wrap .m-section-legend {
+  flex: 0 1 40px;
+  display: flex;
+}
+#m-section-wrap .m-secetion-legend-color {
+  display: flex;
+  flex-flow: column;
+  margin-right: 4px;
+  border: 1px solid #000;
+}
+#m-section-wrap .m-secetion-legend-color li {
+  flex: 1;
+}
+#m-section-wrap .m-secetion-legend-color li span {
+  display: inline-block;
+  width: 12px;
+  height: 100%;
+}
+#m-section-wrap .m-secetion-legend-value {
+  display: flex;
+  flex-flow: column;
+  font-size: 12px;
+  height: 100%;
+  margin-top: 10px;
+  font-weight: 600;
+}
+#m-section-wrap .m-secetion-legend-value li {
+  flex: 1;
+}
+#m-section-wrap .m-secetion-legend-value li span {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  font-weight: 600;
+}/*# sourceMappingURL=gridLayer.css.map */

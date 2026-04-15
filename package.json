@@ -1,0 +1,64 @@
+{
+  "name": "wlxmblayer",
+  "version": "1.0.7",
+  "description": "",
+  "main": "dist/main.js",
+  "files": [
+    "dist/index.html",
+    "dist/main.d.ts",
+    "dist/main.js",
+    "dist/main.min.css",
+    "src/examples",
+    "dist/components",
+    "dist/public/assets"
+  ],
+  "scripts": {
+    "build": "webpack --mode production",
+    "start": "webpack serve --mode development"
+  },
+  "devDependencies": {
+    "@types/dat.gui": "^0.7.13",
+    "@types/md5": "^2.3.5",
+    "@types/node": "^22.13.4",
+    "clean-webpack-plugin": "^4.0.0",
+    "css-loader": "^6.11.0",
+    "dat.gui": "^0.7.9",
+    "file-loader": "^6.2.0",
+    "flyio": "^0.6.14",
+    "html-webpack-plugin": "^5.6.3",
+    "mini-css-extract-plugin": "^2.9.2",
+    "sass": "^1.85.0",
+    "sass-loader": "^16.0.4",
+    "style-loader": "^3.3.4",
+    "terser-webpack-plugin": "^5.3.11",
+    "ts-loader": "^9.5.2",
+    "typescript": "^4.9.5",
+    "url-loader": "^4.1.1",
+    "webpack": "^5.98.0",
+    "webpack-cli": "^4.10.0",
+    "webpack-dev-server": "^4.15.2",
+    "webpack-obfuscator": "^3.5.1"
+  },
+  "dependencies": {
+    "@mapbox/mapbox-gl-draw": "^1.5.0",
+    "@naivemap/mapbox-gl-echarts-layer": "^0.3.3",
+    "@types/geojson": "^7946.0.16",
+    "@types/mapbox__mapbox-gl-draw": "^1.4.8",
+    "bignumber.js": "^9.1.2",
+    "copy-webpack-plugin": "12.0.2",
+    "geojson": "^0.5.0",
+    "md5": "^2.3.0",
+    "uuid": "^11.0.5"
+  },
+  "peerDependencies": {
+    "@types/mapbox-gl": "^3.4.1",
+    "mapbox-gl": "^3.13.0",
+    "@turf/turf": "^7.2.0",
+    "@types/earcut": "^3.0.0",
+    "@types/three": "^0.173.0",
+    "earcut": "^3.0.1",
+    "echarts": "^5.6.0",
+    "three": "^0.173.0",
+    "threebox-plugin": "^2.2.7"
+  }
+}

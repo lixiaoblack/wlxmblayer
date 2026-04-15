@@ -1,0 +1,18 @@
+@import '//at.alicdn.com/t/font_3037811_3sxzwzsalck.css';
+#g-map .y-draw-radio {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 999;
+  background-color: #fff;
+  display: flex;
+  font-size: 14px;
+  cursor: pointer;
+}
+#g-map .y-draw-radio > div {
+  padding: 4px;
+}
+#g-map .y-draw-radio .active {
+  color: #fff;
+  background-color: #1890ff;
+}/*# sourceMappingURL=style.css.map */

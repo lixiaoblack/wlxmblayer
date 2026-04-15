@@ -1,0 +1,10 @@
+@font-face {
+  font-family: 'WindArrow';
+  src:
+    url('icomoon.ttf?z6iykf') format('truetype'),
+    url('icomoon.woff?z6iykf') format('woff'),
+    url('icomoon.svg?z6iykf#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
